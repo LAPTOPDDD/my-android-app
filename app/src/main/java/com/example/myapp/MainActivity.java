@@ -1,4 +1,4 @@
-package com.example.myapp;
+﻿package com.example.myapp;
 
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
@@ -9,7 +9,7 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         TextView tv = new TextView(this);
-        tv.setText("Hello from Python script!");
+        tv.setText("Hello from GitHub Actions!");
         setContentView(tv);
     }
 }
